@@ -1,321 +1,322 @@
 <!DOCTYPE html>
 <html lang="ja">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>日泰シッピングサービス｜日本からタイへ船便で送る</title>
-<meta name="description" content="日本（千葉）からタイへ、船便専門のシッピングサービス。1kg 165バーツ。買い物代行は手数料無料。タイ国内は宅急便でお届けします。">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ALLX TV（XTV）｜海外で日本のテレビを観る</title>
+<meta name="description" content="海外から日本の地上波・BS・CSをライブと1ヶ月録画で。専用機器は不要、アプリとID・パスワードだけ。無料お試し。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@400;500;700;900&display=swap" rel="stylesheet">
 <style>
-  :root{
-    --navy:#0a2240; --navy-dark:#061831; --navy-mid:#103a6b;
-    --red:#c8102e; --gold:#c9a227;
-    --ink:#1c2733; --muted:#5a6a7a; --line:#d9e1e9;
-    --bg:#ffffff; --bg-soft:#f2f5f8;
-  }
-  *{margin:0;padding:0;box-sizing:border-box}
-  html{scroll-behavior:smooth}
-  body{font-family:"Hiragino Kaku Gothic ProN","Hiragino Sans","Noto Sans JP",sans-serif;color:var(--ink);background:var(--bg);line-height:1.75;-webkit-font-smoothing:antialiased}
-  a{color:inherit}
-  .wrap{max-width:1080px;margin:0 auto;padding:0 20px}
-
-  /* header */
-  header{position:sticky;top:0;z-index:50;background:#fff;color:var(--navy);border-bottom:3px solid var(--red);box-shadow:0 1px 6px rgba(10,34,64,.08)}
-  .header-in{display:flex;align-items:center;justify-content:space-between;height:64px}
-  .logo{display:flex;align-items:center;gap:12px;text-decoration:none}
-  .logo-mark{width:38px;height:38px;border:2px solid var(--navy);color:var(--navy);display:flex;align-items:center;justify-content:center;font-weight:800;font-size:15px;letter-spacing:.05em;position:relative}
-  .logo-mark::after{content:"";position:absolute;left:0;right:0;top:50%;height:2px;background:var(--red)}
-  .logo-name{font-size:18px;font-weight:700;letter-spacing:.08em}
-  .logo-sub{font-size:10px;letter-spacing:.28em;color:var(--muted)}
-  nav{display:flex;gap:26px}
-  nav a{text-decoration:none;font-size:13.5px;letter-spacing:.06em;color:var(--navy-mid);font-weight:600}
-  nav a:hover{color:var(--red)}
-  @media(max-width:760px){nav{display:none}.logo-name{font-size:16px}}
-
-  /* hero */
-  .hero{background:#fff;color:var(--navy)}
-  .hero-in{padding:72px 0 54px}
-  .hero .kicker{display:inline-block;border:1.5px solid var(--navy);color:var(--navy);padding:4px 14px;font-size:12px;font-weight:700;letter-spacing:.3em;margin-bottom:22px}
-  .hero h1{font-size:44px;line-height:1.35;font-weight:800;letter-spacing:.04em;color:var(--navy)}
-  .hero h1 .accent{color:var(--red)}
-  .hero p.lead{margin-top:20px;font-size:16.5px;color:#33506e;max-width:560px}
-  .hero .price-chip{margin-top:28px;display:inline-flex;align-items:baseline;gap:10px;background:#fff;color:var(--navy);padding:12px 22px;border:1.5px solid var(--navy);box-shadow:0 3px 10px rgba(10,34,64,.12)}
-  .hero-video{line-height:0;background:#0a2240}
-  .hero-video video{width:100%;height:min(54vw,540px);object-fit:cover}
-  .hero .price-chip .yen{font-size:30px;font-weight:800}
-  .hero .price-chip .unit{font-size:13px;color:var(--muted)}
-  .cta-row{margin-top:30px;display:flex;gap:14px;flex-wrap:wrap}
-  .btn{display:inline-block;text-decoration:none;font-weight:700;font-size:15px;padding:14px 30px;letter-spacing:.05em;transition:.2s}
-  .btn-red{background:var(--red);color:#fff}
-  .btn-red:hover{background:#a50d26}
-  .btn-line{background:#06c755;color:#fff}
-  .btn-line:hover{background:#05a847}
-  .btn-ghost{border:1.5px solid #fff;color:#fff}
-  .btn-ghost:hover{background:rgba(255,255,255,.12)}
-  .hero .btn-ghost{border-color:var(--navy);color:var(--navy)}
-  .hero .btn-ghost:hover{background:rgba(10,34,64,.08)}
-  @media(max-width:760px){.hero-in{padding:64px 0 56px}.hero h1{font-size:31px}}
-
-  /* stats */
-  .stats{background:#fff;color:var(--navy);border-bottom:1px solid var(--line)}
-  .stats .wrap{display:grid;grid-template-columns:repeat(4,1fr);}
-  .stat{padding:26px 10px;text-align:center;border-left:1px solid var(--line)}
-  .stat:first-child{border-left:none}
-  .stat .num{font-size:27px;font-weight:800;letter-spacing:.02em}
-  .stat .num small{font-size:14px;font-weight:600}
-  .stat .lbl{font-size:12px;color:var(--red);font-weight:700;letter-spacing:.12em;margin-top:2px}
-  @media(max-width:760px){.stats .wrap{grid-template-columns:repeat(2,1fr)}.stat{border-top:1px solid var(--line)}}
-
-  section{padding:78px 0}
-  section.soft{background:var(--bg-soft)}
-  .sec-head{margin-bottom:38px}
-  .sec-head .en{font-size:12px;letter-spacing:.34em;color:var(--red);font-weight:700}
-  .sec-head h2{font-size:29px;font-weight:800;letter-spacing:.05em;margin-top:6px;color:var(--navy)}
-  .sec-head p{color:var(--muted);margin-top:8px;max-width:640px}
-
-  /* price */
-  .price-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px}
-  @media(max-width:760px){.price-grid{grid-template-columns:1fr}}
-  .price-card{background:#fff;border:1px solid var(--line);border-top:4px solid var(--navy);padding:30px 28px}
-  .price-card.red{border-top-color:var(--red)}
-  .price-card .tag{font-size:12px;font-weight:700;letter-spacing:.2em;color:var(--muted)}
-  .price-card .amount{font-size:38px;font-weight:800;color:var(--navy);margin:8px 0 4px}
-  .price-card .amount small{font-size:15px;font-weight:600}
-  .price-card p{font-size:14.5px;color:var(--muted)}
-  .price-note{margin-top:22px;background:#fff;border:1px dashed var(--navy-mid);padding:18px 22px;font-size:14.5px}
-  .price-note b{color:var(--navy)}
-
-  /* steps */
-  .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
-  @media(max-width:900px){.steps{grid-template-columns:repeat(2,1fr)}}
-  @media(max-width:560px){.steps{grid-template-columns:1fr}}
-  .step{background:#fff;border:1px solid var(--line);padding:26px 24px;position:relative}
-  .step .no{font-size:12px;font-weight:800;letter-spacing:.24em;color:var(--red)}
-  .step h3{font-size:17.5px;font-weight:700;margin:8px 0 8px;color:var(--navy)}
-  .step p{font-size:14px;color:var(--muted)}
-  .step .addr{background:var(--bg-soft);padding:12px 14px;margin-top:10px;font-size:13.5px;color:var(--ink)}
-
-  /* proxy */
-  .proxy{display:grid;grid-template-columns:1.1fr .9fr;gap:34px;align-items:center}
-  @media(max-width:760px){.proxy{grid-template-columns:1fr}}
-  .proxy h3{font-size:23px;font-weight:800;color:var(--navy);line-height:1.5}
-  .proxy p{color:var(--muted);margin-top:12px}
-  .proxy .free{display:inline-block;background:var(--red);color:#fff;font-weight:700;font-size:13px;padding:3px 12px;margin-bottom:14px;letter-spacing:.08em}
-  .proxy-card{background:var(--navy);color:#fff;padding:30px 28px}
-  .proxy-card h4{font-size:15px;letter-spacing:.14em;margin-bottom:14px;color:#ffd9de}
-  .proxy-card ol{margin-left:20px;font-size:14.5px;color:#d7e3f0}
-  .proxy-card li{margin-bottom:8px}
-
-  /* prohibited */
-  .ng-list{display:grid;grid-template-columns:repeat(3,1fr);gap:10px 26px;list-style:none}
-  @media(max-width:760px){.ng-list{grid-template-columns:repeat(2,1fr)}}
-  @media(max-width:480px){.ng-list{grid-template-columns:1fr}}
-  .ng-list li{font-size:14.5px;padding:9px 4px;border-bottom:1px solid var(--line)}
-  .ng-list li::before{content:"×";color:var(--red);font-weight:800;margin-right:9px}
-  .ng-note{margin-top:18px;font-size:13.5px;color:var(--muted)}
-
-  /* contact */
-  .contact{background:var(--navy-dark);color:#fff;text-align:center}
-  .contact h2{font-size:28px;font-weight:800;letter-spacing:.05em}
-  .contact p{color:#b9cee4;margin-top:10px}
-  .contact .line-id{margin-top:22px;font-size:15px}
-  .contact .line-id b{font-size:21px;letter-spacing:.06em;background:rgba(255,255,255,.1);padding:6px 18px;display:inline-block;margin-left:8px}
-  .qr-box{margin:26px auto 4px;background:#fff;padding:16px 16px 10px;width:202px;box-shadow:0 3px 10px rgba(10,34,64,.25)}
-  .qr-box img{width:170px;height:170px;display:block}
-  .qr-box p{color:var(--navy);font-size:12.5px;font-weight:700;margin-top:8px;letter-spacing:.04em}
-  .contact .cta-row{justify-content:center}
-
-  footer{background:#04101f;color:#7e97b1;font-size:12.5px;padding:30px 0;text-align:center;letter-spacing:.05em}
+  html, body { margin: 0; padding: 0; background: #ffffff; }
+  * { box-sizing: border-box; }
+  body { font-family: 'Zen Kaku Gothic New', sans-serif; color: #1d1d1f; -webkit-font-smoothing: antialiased; }
+  a { color: #0a5ca8; text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  .wrap { max-width: 1080px; margin: 0 auto; padding: 0 22px; }
+  .kicker { font-size: 13px; font-weight: 700; color: #6e6e73; letter-spacing: 0.02em; margin-bottom: 12px; }
+  .card { background: #f5f5f7; border-radius: 22px; }
+  .btn { display: inline-block; background: #0071e3; color: #fff; font-weight: 500; padding: 12px 24px; border-radius: 980px; }
+  .btn:hover { background: #0077ed; text-decoration: none; }
+  .btn.ghost { background: transparent; border: 1px solid #0071e3; color: #0071e3; }
+  .btn.ghost:hover { background: #0071e3; color: #fff; }
+  header.site { position: sticky; top: 0; z-index: 30; background: rgba(255,255,255,0.86); backdrop-filter: saturate(180%) blur(20px); border-bottom: 1px solid #e8e8ed; }
+  header.site .bar { max-width: 1080px; margin: 0 auto; padding: 0 22px; height: 52px; display: flex; align-items: center; gap: 34px; }
+  .logo { font-size: 19px; font-weight: 900; letter-spacing: 0.04em; color: #1d1d1f; }
+  .logo span { color: #0071e3; }
+  nav.main { display: flex; gap: 30px; font-size: 13px; }
+  nav.main a { color: #1d1d1f; }
+  @media (max-width: 640px) { nav.main { display: none; } }
+  h1.hero { font-size: clamp(44px, 6vw, 76px); font-weight: 900; letter-spacing: -0.03em; line-height: 1.08; margin: 0 0 18px; }
+  h2.sec { font-size: clamp(34px, 4.4vw, 52px); font-weight: 900; letter-spacing: -0.03em; line-height: 1.15; margin: 0 0 18px; }
+  .lead { font-size: 18px; line-height: 1.75; color: #424245; }
+  .grid { display: grid; gap: 20px; }
+  .epg { background: #1d1d1f; border-radius: 18px; color: #f5f5f7; padding: 26px 28px; text-align: left; }
+  .epg .row { display: flex; justify-content: space-between; gap: 16px; padding: 10px 0; border-bottom: 1px solid #333336; font-size: 15px; }
+  .epg .row:last-child { border-bottom: none; }
+  .epg .ch { color: #a1a1a6; flex: none; width: 9em; }
+  .epg .live { color: #ff6961; font-weight: 700; flex: none; }
+  .chlist { display: grid; gap: 9px; font-size: 14px; color: #424245; line-height: 1.5; }
+  .price { font-size: 46px; font-weight: 900; letter-spacing: -0.03em; }
+  .faq-item { padding: 26px 0; border-bottom: 1px solid #e8e8ed; }
+  .faq-item .q { font-size: 18px; font-weight: 700; letter-spacing: -0.01em; margin-bottom: 10px; }
+  .faq-item p { font-size: 16px; line-height: 1.85; color: #424245; margin: 0; }
+  footer.site { background: #f5f5f7; padding: 44px 22px 40px; font-size: 12px; color: #6e6e73; }
+  footer.site a { color: inherit; }
+  .stepnum { font-size: 40px; font-weight: 900; color: #d2d2d7; letter-spacing: -0.03em; line-height: 1; margin-bottom: 18px; }
 </style>
 </head>
 <body>
 
-<header>
-  <div class="wrap header-in">
-    <a class="logo" href="#">
-      <span class="logo-mark">日泰</span>
-      <span>
-        <span class="logo-name">日泰シッピングサービス</span><br>
-        <span class="logo-sub">JAPAN – THAILAND SHIPPING SERVICE</span>
-      </span>
-    </a>
-    <nav>
-      <a href="#price">料金</a>
-      <a href="#flow">お届けまでの流れ</a>
-      <a href="#proxy">買い物代行</a>
-      <a href="#ng">送れないもの</a>
-      <a href="#contact">お問合せ</a>
+<header class="site">
+  <div class="bar">
+    <div class="logo">ALLX <span>TV</span></div>
+    <nav class="main">
+      <a href="#features">特長</a>
+      <a href="#channels">チャンネル</a>
+      <a href="#pricing">価格</a>
+      <a href="#setup">はじめ方</a>
+      <a href="#faq">サポート</a>
     </nav>
+    <div style="margin-left: auto;">
+      <a href="#pricing" style="font-size: 13px; font-weight: 500; color: #0a5ca8;">購入</a>
+    </div>
   </div>
 </header>
 
-<div class="hero">
-  <div class="wrap hero-in">
-    <span class="kicker">日本 → タイ 船便専門</span>
-    <h1>日本からタイへ、<br><span class="accent">船便で送ろう。</span></h1>
-    <p class="lead">日本の倉庫に荷物を送るだけ。あとは船便でタイへ運び、タイ国内は宅急便でご自宅までお届けします。重い荷物でも安心の重量料金です。</p>
-    <div>
-      <span class="price-chip"><span class="unit">船便</span><span class="yen">1kg 165</span><span class="unit">バーツ</span></span>
-    </div>
-    <div class="cta-row">
-      <a class="btn btn-red" href="https://docs.google.com/forms/d/e/1FAIpQLSe6fXHZrZbPuuYjItyunVWZ9lCci6C3D31ZLfpGaLtpOQrJPw/viewform" target="_blank" rel="noopener">申し込む</a>
-      <a class="btn btn-line" href="https://lin.ee/4olHYrp" target="_blank" rel="noopener">公式LINEで相談</a>
-    </div>
+<section style="text-align: center; padding: 76px 22px 0;">
+  <h1 class="hero">日本のテレビ、そのまま。</h1>
+  <p style="font-size: clamp(19px, 2.2vw, 26px); font-weight: 500; margin: 0 auto 20px; max-width: 22em; line-height: 1.45; letter-spacing: -0.01em;">全チャンネル1ヶ月録画。放送中の番組も、頭から。</p>
+  <div style="display: flex; gap: 26px; justify-content: center; align-items: center; flex-wrap: wrap; font-size: 17px;">
+    <a class="btn" href="#setup">無料で試す</a>
+    <a href="#pricing" style="color: #0a5ca8;">$299 スタートセットを見る</a>
   </div>
-</div>
-
-<div class="hero-video">
-  <video autoplay muted loop playsinline poster="poster.jpg">
-    <source src="ship.mp4" type="video/mp4">
-  </video>
-</div>
-
-<div class="stats">
-  <div class="wrap">
-    <div class="stat"><div class="num">165<small> バーツ/kg</small></div><div class="lbl">船便料金</div></div>
-    <div class="stat"><div class="num">最大1.5<small> ヶ月</small></div><div class="lbl">お届けまでの目安</div></div>
-    <div class="stat"><div class="num">20<small> kgまで</small></div><div class="lbl">ダンボール1箱あたり</div></div>
-    <div class="stat"><div class="num">3<small> ヶ月</small></div><div class="lbl">倉庫での保管可</div></div>
-  </div>
-</div>
-
-<section id="price">
-  <div class="wrap">
-    <div class="sec-head">
-      <div class="en">PRICE</div>
-      <h2>料金</h2>
-      <p>ご請求金額は「船便料金 ＋ タイ国内の宅急便代」の合計です。お支払いは銀行振込かQR決済でお願いしています。</p>
+  <p style="font-size: 14px; color: #6e6e73; margin: 18px 0 0;">専用機器は不要です。アプリとID・パスワードだけですぐに観られます。</p>
+  <div style="max-width: 880px; margin: 44px auto 0;">
+    <div class="epg">
+      <div class="row"><span class="ch">NHK総合</span><span>ニュース・情報番組</span><span class="live">● LIVE</span></div>
+      <div class="row"><span class="ch">日本テレビ</span><span>ドラマ（1ヶ月録画から再生中）</span><span>録画</span></div>
+      <div class="row"><span class="ch">BS朝日</span><span>時代劇（追っかけ視聴中）</span><span>追っかけ</span></div>
+      <div class="row"><span class="ch">J SPORTS</span><span>スポーツ中継</span><span class="live">● LIVE</span></div>
+      <div class="row"><span class="ch">時代劇専門</span><span>映画・ドラマ</span><span>録画</span></div>
     </div>
-    <div class="price-grid">
-      <div class="price-card red">
-        <div class="tag">A. 船便（日本 → タイ）</div>
-        <div class="amount">165<small> バーツ / 1kg</small></div>
-        <p>重さで決まるシンプルな料金です。船便は重い荷物ほどお得です。</p>
-      </div>
-      <div class="price-card">
-        <div class="tag">B. タイ国内の宅急便</div>
-        <div class="amount">約200<small> バーツ〜</small></div>
-        <p>大きさ・重さによって変わります（目安：5kg程度で約200バーツ）。タイの倉庫からお届け先まで宅急便でお届けします。</p>
-      </div>
-    </div>
-    <div class="price-note"><b>A ＋ B ＝ ご請求金額</b><br>担当者から送料をご請求します。お支払いは銀行振込かQRです。</div>
   </div>
 </section>
 
-<section id="flow" class="soft">
+<section id="features" style="padding: 96px 22px 0;">
   <div class="wrap">
-    <div class="sec-head">
-      <div class="en">FLOW</div>
-      <h2>お届けまでの流れ</h2>
-    </div>
-    <div class="steps">
-      <div class="step">
-        <div class="no">STEP 1</div>
-        <h3>荷物を送る</h3>
-        <p>千葉の倉庫に荷物を送ってください。</p>
-        <div class="addr">〒270-1465　千葉県 柏市 手賀1402-1<br>Bannchan Sayaka 宛<br>電話：080-7958-7902<br>＊お客様の名前を必ず記入して下さい</div>
+    <div class="grid" style="grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));">
+      <div class="card" style="padding: 44px 40px; min-height: 320px; display: flex; flex-direction: column;">
+        <div class="kicker">全チャンネル1ヶ月録画</div>
+        <h2 style="font-size: 34px; font-weight: 900; letter-spacing: -0.02em; line-height: 1.22; margin: 0 0 14px;">予約は、いらない。</h2>
+        <p style="font-size: 16px; line-height: 1.8; color: #424245; margin: 0; max-width: 24em;">地上波・BS・CSを常時録画。過去1ヶ月のどの番組でも、見たいと思ったときに呼び出せます。</p>
       </div>
-      <div class="step">
-        <div class="no">STEP 2</div>
-        <h3>フォーム入力</h3>
-        <p>送り状の写真と、タイ国内のお届け先（名前・住所）を申込フォームから送ってください。</p>
-      </div>
-      <div class="step">
-        <div class="no">STEP 3</div>
-        <h3>荷物の確認</h3>
-        <p>千葉の倉庫に荷物が届いたかは、<a href="https://www.japanranger.com/index.php" target="_blank" rel="noopener">倉庫HP</a>で送り状番号を入力して確認できます。タイに到着したかどうかは公式LINEからお問合せください。</p>
-      </div>
-      <div class="step">
-        <div class="no">STEP 4</div>
-        <h3>タイに到着</h3>
-        <p>タイ国内倉庫に船便が到着します（千葉の倉庫からタイまで最大1.5ヶ月程度かかります）。</p>
-      </div>
-      <div class="step">
-        <div class="no">STEP 5</div>
-        <h3>宅急便で届きます</h3>
-        <p>タイの倉庫からお届け先まで、宅急便でお届けします。</p>
-      </div>
-      <div class="step">
-        <div class="no">STEP 6</div>
-        <h3>お支払い</h3>
-        <p>担当者から送料を請求します。お支払いは銀行振込かQRです。</p>
+      <div class="card" style="padding: 44px 40px; min-height: 320px; display: flex; flex-direction: column;">
+        <div class="kicker">追っかけ視聴</div>
+        <h2 style="font-size: 34px; font-weight: 900; letter-spacing: -0.02em; line-height: 1.22; margin: 0 0 14px;">途中から、じゃない。</h2>
+        <p style="font-size: 16px; line-height: 1.8; color: #424245; margin: 0; max-width: 24em;">始まっている番組も頭から再生。追いついたら、そのまま生放送に合流します。</p>
       </div>
     </div>
   </div>
 </section>
 
-<section id="proxy">
-  <div class="wrap">
-    <div class="sec-head">
-      <div class="en">SHOPPING PROXY</div>
-      <h2>買い物代行</h2>
+<section style="padding: 20px 22px 0;">
+  <div class="wrap grid" style="grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));">
+    <div class="card" style="padding: 36px 32px;">
+      <div class="kicker">時差</div>
+      <h3 style="font-size: 24px; font-weight: 900; letter-spacing: -0.02em; line-height: 1.3; margin: 0 0 12px;">現地時間の番組表</h3>
+      <p style="font-size: 15px; line-height: 1.8; color: #424245; margin: 0;">日本時間との併記も。朝の情報番組を、現地の夜に見つけられます。</p>
     </div>
-    <div class="proxy">
-      <div>
-        <span class="free">代行手数料 無料</span>
-        <h3>日本の通販で買いたいものを、<br>代わりにお買い物します。</h3>
-        <p>Amazon・楽天など、日本のネット通販の商品を代わりに購入し、船便でまとめてタイへお送りします。買いたい商品のページ（URL）を公式LINEで送ってください。</p>
-        <div class="cta-row">
-          <a class="btn btn-line" href="https://lin.ee/4olHYrp" target="_blank" rel="noopener">LINEで商品を送る</a>
+    <div class="card" style="padding: 36px 32px;">
+      <div class="kicker">スポーツ</div>
+      <h3 style="font-size: 24px; font-weight: 900; letter-spacing: -0.02em; line-height: 1.3; margin: 0 0 12px;">結果を知る前に</h3>
+      <p style="font-size: 15px; line-height: 1.8; color: #424245; margin: 0;">MLBをはじめ日本のスポーツ中継に対応。頭から追いかけられます。</p>
+    </div>
+    <div class="card" style="padding: 36px 32px;">
+      <div class="kicker">回線</div>
+      <h3 style="font-size: 24px; font-weight: 900; letter-spacing: -0.02em; line-height: 1.3; margin: 0 0 12px;">止まらない画質制御</h3>
+      <p style="font-size: 15px; line-height: 1.8; color: #424245; margin: 0;">通信状況を見ながら自動調整。不安定な回線でも再生を続けます。</p>
+    </div>
+  </div>
+</section>
+
+<section style="padding: 96px 22px 0;">
+  <div class="wrap">
+    <div class="card" style="padding: 44px 40px; background: #1d1d1f; color: #f5f5f7;">
+      <div class="kicker" style="color: #a1a1a6;">はじめ方</div>
+      <h2 style="font-size: 34px; font-weight: 900; letter-spacing: -0.02em; line-height: 1.22; margin: 0 0 14px;">機器は、いらない。</h2>
+      <p style="font-size: 16px; line-height: 1.8; color: #d2d2d7; margin: 0; max-width: 40em;">お持ちのスマホ・PC・タブレットにアプリを入れ、IDとパスワードを入力するだけですぐに観られます。テレビの大画面で観たい方には、設定済みのFire TV Stick／アンドロイドボックスをお送りします。</p>
+      <p style="margin: 22px 0 0;"><a href="https://allxtv.com/download" style="display: inline-block; background: #fff; color: #1d1d1f; font-weight: 500; padding: 10px 20px; border-radius: 980px;">アプリをダウンロード</a></p>
+    </div>
+  </div>
+</section>
+
+<section id="channels" style="padding: 110px 22px 0;">
+  <div class="wrap" style="text-align: center;">
+    <div class="kicker">チャンネル</div>
+    <h2 class="sec">78チャンネル。<br>映画とドラマ、2万本以上。</h2>
+    <p class="lead" style="margin: 0 auto 44px; max-width: 32em;">地上波、BS民放、CS放送まで。すべて1ヶ月録画と追っかけ視聴に対応しています。</p>
+    <div class="grid" style="grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); text-align: left;">
+      <div class="card" style="padding: 32px 30px 34px;">
+        <div style="display: flex; align-items: baseline; justify-content: space-between; margin-bottom: 18px;">
+          <h3 style="font-size: 21px; font-weight: 900; letter-spacing: -0.02em; margin: 0;">地上波</h3>
+          <span style="font-size: 13px; color: #6e6e73;">15 ch</span>
+        </div>
+        <div class="chlist">
+          <div>NHK総合・東京</div><div>NHK Eテレ</div><div>日本テレビ</div><div>テレビ朝日</div><div>TBSテレビ</div><div>テレビ東京</div><div>フジテレビ</div><div>TOKYO MX</div><div>NHK総合・大阪</div><div>読売テレビ</div><div>毎日放送</div><div>関西テレビ</div><div>朝日放送</div><div>テレビ大阪</div><div>サンテレビ</div>
         </div>
       </div>
-      <div class="proxy-card">
-        <h4>ご利用の流れ</h4>
-        <ol>
-          <li>買いたい商品のURLを公式LINEで送信</li>
-          <li>金額をご案内 → お支払い確認後に購入</li>
-          <li>千葉の倉庫に到着後、船便でタイへ</li>
-          <li>タイ国内は宅急便でお届け</li>
-        </ol>
+      <div class="card" style="padding: 32px 30px 34px;">
+        <div style="display: flex; align-items: baseline; justify-content: space-between; margin-bottom: 18px;">
+          <h3 style="font-size: 21px; font-weight: 900; letter-spacing: -0.02em; margin: 0;">BS民放</h3>
+          <span style="font-size: 13px; color: #6e6e73;">23 ch</span>
+        </div>
+        <div class="chlist">
+          <div>NHK BS</div><div>BS11</div><div>BSjapanet</div><div>BS日テレ</div><div>BS朝日</div><div>BS-TBS</div><div>BSテレ東</div><div>BSフジ</div><div>WOWOWプレミアム</div><div>WOWOWライブ</div><div>WOWOWシネマ</div><div>スター・チャンネル1</div><div>スター・チャンネル2</div><div>スター・チャンネル3</div><div>グリーンチャンネル</div><div>BSアニマックス</div><div>J SPORTS 1</div><div>J SPORTS 2</div><div>J SPORTS 3</div><div>J SPORTS 4</div><div>BS釣りビジョン</div><div>BS日本映画専門チャンネル</div><div>ディズニー・チャンネル</div>
+        </div>
+      </div>
+      <div class="card" style="padding: 32px 30px 34px;">
+        <div style="display: flex; align-items: baseline; justify-content: space-between; margin-bottom: 18px;">
+          <h3 style="font-size: 21px; font-weight: 900; letter-spacing: -0.02em; margin: 0;">CS放送</h3>
+          <span style="font-size: 13px; color: #6e6e73;">40 ch</span>
+        </div>
+        <div class="chlist">
+          <div>衛星劇場</div><div>GAORA SPORTS</div><div>スカイA sports+</div><div>日テレ G+</div><div>ゴルフネットHD</div><div>時代劇専門チャンネル</div><div>ファミリー劇場HD</div><div>FOX</div><div>MONDO TV</div><div>MUSIC AIR</div><div>MUSIC ON! TV</div><div>ミュージック・ジャパンTV</div><div>スペースシャワーTV</div><div>MTV HD</div><div>カートゥーン ネットワーク</div><div>キッズステーション</div><div>ディズニージュニア</div><div>ディスカバリーチャンネル</div><div>アニマルプラネット</div><div>ヒストリーチャンネル</div><div>ナショナル ジオグラフィック</div><div>TBSチャンネル1</div><div>TBSチャンネル2</div><div>テレ朝チャンネル1</div><div>テレ朝チャンネル2</div><div>CNNj</div><div>旅チャンネル</div><div>フジテレビNEXT</div><div>フジテレビONE</div><div>フジテレビTWO</div><div>東映チャンネル</div><div>チャンネル銀河</div><div>AXN</div><div>AT-X</div><div>AXNミステリー</div><div>日テレNEWS24</div><div>ファイティングTV サムライ</div><div>チャンネルNECO</div><div>日テレプラス</div><div>日経CNBC</div>
+        </div>
       </div>
     </div>
   </div>
 </section>
 
-<section id="ng" class="soft">
-  <div class="wrap">
-    <div class="sec-head">
-      <div class="en">PROHIBITED ITEMS</div>
-      <h2>送れないもの</h2>
-      <p>以下はお取り扱いできません。判断に迷うものは、送る前に公式LINEでご相談ください。</p>
-    </div>
-    <ul class="ng-list">
-      <li>現金・貴金属</li>
-      <li>パスポートなどの重要書類</li>
-      <li>危険物（可燃性・爆発性のもの、ガス、スプレー缶、花火）</li>
-      <li>液体・粉末</li>
-      <li>電池・リチウム電池・バッテリー類</li>
-      <li>武器・刃物</li>
-      <li>麻薬・違法薬物</li>
-      <li>動物・植物・生もの</li>
-      <li>お酒・タバコ</li>
-      <li>医薬品・サプリメント</li>
-      <li>電子タバコ</li>
-      <li>コピー商品・偽造品</li>
-      <li>骨董品・美術品</li>
-      <li>その他、法令で禁止されているもの</li>
-    </ul>
-    <p class="ng-note">※ ダンボール1箱あたり20kgまでです。1箱が20kgを超える場合は、複数の箱に分けてください（20kg以上入れると関税がかかる場合があります）。</p>
-  </div>
-</section>
-
-<section id="contact" class="contact">
-  <div class="wrap">
-    <h2>お見積もり・お申込みはLINEでお気軽に</h2>
-    <p>「これ送れる？」「いくらかかる？」— まずは公式LINEからご相談ください。</p>
-    <div class="line-id">公式LINE ID<b>@491ffntw</b></div>
-    <div class="qr-box">
-      <img src="line-qr.png" alt="公式LINE QRコード">
-      <p>スマホで読み取って友だち追加</p>
-    </div>
-    <div class="cta-row">
-      <a class="btn btn-line" href="https://lin.ee/4olHYrp" target="_blank" rel="noopener">公式LINEを追加</a>
-      <a class="btn btn-ghost" href="https://docs.google.com/forms/d/e/1FAIpQLSe6fXHZrZbPuuYjItyunVWZ9lCci6C3D31ZLfpGaLtpOQrJPw/viewform" target="_blank" rel="noopener">申込フォーム</a>
+<section id="setup" style="padding: 110px 22px 0;">
+  <div class="wrap" style="text-align: center;">
+    <div class="kicker">はじめ方</div>
+    <h2 class="sec">申し込んだら、すぐ。</h2>
+    <p class="lead" style="margin: 0 auto 44px; max-width: 30em;">まずは無料お試し。IDとパスワードをお渡しするだけですぐに試せます。</p>
+    <div class="grid" style="grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); text-align: left;">
+      <div style="border: 1px solid #e8e8ed; border-radius: 22px; padding: 32px 30px 34px;">
+        <div class="stepnum">1</div>
+        <h3 style="font-size: 19px; font-weight: 700; letter-spacing: -0.01em; margin: 0 0 10px;">無料で試す</h3>
+        <p style="font-size: 15px; line-height: 1.8; color: #424245; margin: 0;">お問い合わせいただければ、お試し用のIDとパスワードをお渡しします。料金はかかりません。</p>
+      </div>
+      <div style="border: 1px solid #e8e8ed; border-radius: 22px; padding: 32px 30px 34px;">
+        <div class="stepnum">2</div>
+        <h3 style="font-size: 19px; font-weight: 700; letter-spacing: -0.01em; margin: 0 0 10px;">アプリで観る</h3>
+        <p style="font-size: 15px; line-height: 1.8; color: #424245; margin: 0;">お持ちのスマホ・PC・タブレットにアプリを入れ、IDとパスワードを入力するだけ。専用機器は不要です。<br><a href="https://allxtv.com/download">アプリのダウンロードはこちら</a></p>
+      </div>
+      <div style="border: 1px solid #e8e8ed; border-radius: 22px; padding: 32px 30px 34px;">
+        <div class="stepnum">3</div>
+        <h3 style="font-size: 19px; font-weight: 700; letter-spacing: -0.01em; margin: 0 0 10px;">気に入ったら購入</h3>
+        <p style="font-size: 15px; line-height: 1.8; color: #424245; margin: 0;">お支払いはPayPal経由（クレジットカード可）。テレビで観たい方にはセットトップボックスをお届けします。</p>
+      </div>
     </div>
   </div>
 </section>
 
-<footer>
-  <div class="wrap">日泰シッピングサービス｜日本（千葉）→タイ 船便専門｜倉庫：〒270-1465 千葉県柏市手賀1402-1<br><span style="font-size:11px">映像：Alexander Bobrov / Pexels</span></div>
+<section id="pricing" style="padding: 110px 22px 0;">
+  <div class="wrap" style="text-align: center;">
+    <div class="kicker">価格</div>
+    <h2 class="sec">前払い一括、追加費用なし。</h2>
+    <p class="lead" style="margin: 0 auto 44px; max-width: 30em;">お支払いはすべてPayPal経由で完結します。月額の自動課金はありません。</p>
+    <div class="grid" style="grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); text-align: left;">
+      <div class="card" style="padding: 40px 36px 42px; display: flex; flex-direction: column;">
+        <div class="kicker">新規の方</div>
+        <h3 style="font-size: 25px; font-weight: 900; letter-spacing: -0.02em; line-height: 1.3; margin: 0 0 16px;">スタートセット</h3>
+        <div class="price">$299</div>
+        <div style="font-size: 14px; color: #6e6e73; margin-bottom: 26px;">一括（視聴料6ヶ月分込み）</div>
+        <a class="btn" href="https://allxtv.com" style="display: block; text-align: center; font-size: 16px; padding: 13px; margin-bottom: 26px;">新規の方はこちら</a>
+        <div style="display: grid; gap: 11px; font-size: 15px; color: #424245; line-height: 1.6;">
+          <div>セットトップボックス本体</div>
+          <div>送料込み（国際発送）</div>
+          <div>視聴料 6ヶ月分</div>
+          <div>全チャンネル・全録対応</div>
+          <div>スマホ・PCでも視聴可能</div>
+        </div>
+      </div>
+      <div class="card" id="renew" style="padding: 40px 36px 42px; display: flex; flex-direction: column; outline: 2px solid #0071e3; outline-offset: -2px;">
+        <div class="kicker" style="color: #0071e3;">更新 ・ おすすめ</div>
+        <h3 style="font-size: 25px; font-weight: 900; letter-spacing: -0.02em; line-height: 1.3; margin: 0 0 16px;">視聴継続 12ヶ月</h3>
+        <div class="price">$398</div>
+        <div style="font-size: 14px; color: #6e6e73; margin-bottom: 26px;">一括（12ヶ月分）</div>
+        <a class="btn" href="https://allxtv.com" style="display: block; text-align: center; font-size: 16px; padding: 13px; margin-bottom: 26px;">更新はこちらから</a>
+        <div style="display: grid; gap: 11px; font-size: 15px; color: #424245; line-height: 1.6;">
+          <div>視聴継続期間 12ヶ月</div>
+          <div>6ヶ月更新は $240</div>
+          <div>月あたりの負担が最小</div>
+          <div>全チャンネル・全録対応</div>
+          <div>PayPal でのお支払い</div>
+        </div>
+      </div>
+      <div class="card" style="padding: 40px 36px 42px; display: flex; flex-direction: column;">
+        <div class="kicker">機器のみ</div>
+        <h3 style="font-size: 25px; font-weight: 900; letter-spacing: -0.02em; line-height: 1.3; margin: 0 0 16px;">セットトップボックス</h3>
+        <div class="price">$120</div>
+        <div style="font-size: 14px; color: #6e6e73; margin-bottom: 26px;">送料込み</div>
+        <a class="btn ghost" href="https://allxtv.com" style="display: block; text-align: center; font-size: 16px; padding: 12px; margin-bottom: 26px;">機器を購入</a>
+        <div style="display: grid; gap: 11px; font-size: 15px; color: #424245; line-height: 1.6;">
+          <div>2台目のご利用に</div>
+          <div>本体一式（送料込み）</div>
+          <div>接続はケーブル2本のみ</div>
+          <div>PayPal でのお支払い</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="faq" style="padding: 110px 22px 0;">
+  <div style="max-width: 800px; margin: 0 auto;">
+    <h2 style="font-size: clamp(30px, 3.6vw, 42px); font-weight: 900; letter-spacing: -0.03em; line-height: 1.2; margin: 0 0 32px; text-align: center;">よくある質問</h2>
+    <div style="border-top: 1px solid #e8e8ed;">
+      <div class="faq-item">
+        <div class="q">無料お試しはありますか？</div>
+        <p>はい。IDとパスワードをお渡しして実際にお試しいただけます。お気軽にお問い合わせください。</p>
+      </div>
+      <div class="faq-item">
+        <div class="q">専用機器が必要ですか？</div>
+        <p>不要です。お持ちのスマホ・PC・タブレットにアプリを入れ、IDとパスワードを入力するだけで観られます。テレビの大画面で観たい方には、設定済みのFire TV Stick／アンドロイドボックス、またはセットトップボックスをお送りします。</p>
+      </div>
+      <div class="faq-item">
+        <div class="q">インターネット回線はどれくらい必要ですか？</div>
+        <p>フルHD視聴で下り5Mbps以上を推奨しています。回線が細い環境では画質を自動的に落として再生を継続します。</p>
+      </div>
+      <div class="faq-item">
+        <div class="q">日本に一時帰国しても使えますか？</div>
+        <p>はい。同じアカウントのまま、滞在先の時間帯に合わせて番組表が切り替わります。</p>
+      </div>
+      <div class="faq-item">
+        <div class="q">お支払い方法は何がありますか？</div>
+        <p>PayPal経由でのお支払いです。クレジットカードをお使いの場合もPayPalの決済画面からお手続きいただけます。視聴期間の満了前に更新のご案内をお送りします。</p>
+      </div>
+      <div class="faq-item">
+        <div class="q">録画した番組の保存期間は？</div>
+        <p>放送日から1ヶ月間です。お気に入り登録した番組は保存期間を延長できます。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section style="padding: 110px 22px 120px; text-align: center;">
+  <h2 style="font-size: clamp(34px, 4.6vw, 56px); font-weight: 900; letter-spacing: -0.03em; line-height: 1.14; margin: 0 0 20px;">今夜の番組から、はじめる。</h2>
+  <p style="font-size: 19px; line-height: 1.7; color: #424245; margin: 0 auto 30px; max-width: 26em;">まずは無料お試しから。スタートセット $299（セットトップボックス・送料・視聴料6ヶ月分すべて込み）もご用意しています。</p>
+  <a class="btn" href="#setup" style="font-size: 17px; padding: 14px 30px;">無料で試す</a>
+  <p style="font-size: 14px; color: #6e6e73; margin: 22px 0 0;">お問い合わせ：<a href="mailto:info@allxtv.com">info@allxtv.com</a> ／ LINE @puj4538n</p>
+</section>
+
+<footer class="site">
+  <div style="max-width: 1080px; margin: 0 auto;">
+    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 32px; padding-bottom: 32px; border-bottom: 1px solid #d2d2d7;">
+      <div style="display: grid; gap: 10px; align-content: start;">
+        <div style="color: #1d1d1f; font-weight: 700; margin-bottom: 2px;">サービス</div>
+        <a href="#features">特長</a>
+        <a href="#channels">チャンネル</a>
+        <a href="#setup">はじめ方</a>
+        <a href="#pricing">価格</a>
+      </div>
+      <div style="display: grid; gap: 10px; align-content: start;">
+        <div style="color: #1d1d1f; font-weight: 700; margin-bottom: 2px;">サポート</div>
+        <a href="#faq">よくある質問</a>
+        <a href="mailto:info@allxtv.com">お問い合わせ</a>
+        <a href="https://allxtv.com">公式サイト</a>
+      </div>
+      <div style="display: grid; gap: 10px; align-content: start;">
+        <div style="color: #1d1d1f; font-weight: 700; margin-bottom: 2px;">お支払い</div>
+        <a href="#pricing">価格・お支払いについて</a>
+        <a href="#renew">更新手続き</a>
+      </div>
+      <div style="display: grid; gap: 10px; align-content: start;">
+        <div style="color: #1d1d1f; font-weight: 700; margin-bottom: 2px;">連絡先</div>
+        <a href="mailto:info@allxtv.com">info@allxtv.com</a>
+        <span>LINE @puj4538n</span>
+        <a href="https://allxtv.com">https://allxtv.com</a>
+      </div>
+    </div>
+    <div style="padding-top: 22px; display: flex; justify-content: space-between; gap: 20px; flex-wrap: wrap;">
+      <span>チャンネル構成は地域・契約内容により変更となる場合があります。</span>
+      <span>© 2026 ALLX TV</span>
+    </div>
+  </div>
 </footer>
 
 </body>
