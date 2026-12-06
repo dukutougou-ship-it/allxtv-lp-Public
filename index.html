@@ -45,6 +45,20 @@
   footer.site { background: #f5f5f7; padding: 44px 22px 40px; font-size: 12px; color: #6e6e73; }
   footer.site a { color: inherit; }
   .stepnum { font-size: 40px; font-weight: 900; color: #d2d2d7; letter-spacing: -0.03em; line-height: 1; margin-bottom: 18px; }
+
+  /* --- restored: hero video (from v2) --- */
+  .hero-sec { position: relative; overflow: hidden; display: flex; align-items: center; min-height: 84vh; background: #0b0e17; text-align: center; }
+  .hero-video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+  .hero-overlay { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(8,10,18,0.55) 0%, rgba(8,10,18,0.36) 46%, rgba(8,10,18,0.58) 100%); }
+  .hero-fade { position: absolute; left: 0; right: 0; bottom: 0; height: 110px; background: linear-gradient(180deg, rgba(255,255,255,0) 0%, #ffffff 100%); }
+  .hero-inner { position: relative; z-index: 2; width: 100%; padding: 110px 22px 120px; }
+  .hero-sec h1.hero { color: #ffffff; text-shadow: 0 2px 34px rgba(0,0,0,0.38); }
+  .hero-sub { font-size: clamp(19px, 2.2vw, 26px); font-weight: 500; margin: 0 auto 24px; max-width: 22em; line-height: 1.45; letter-spacing: -0.01em; color: #ffffff; text-shadow: 0 1px 20px rgba(0,0,0,0.4); }
+  .hero-link { color: #ffffff; font-weight: 500; border-bottom: 1px solid rgba(255,255,255,0.65); padding-bottom: 2px; }
+  .hero-link:hover { text-decoration: none; border-bottom-color: #ffffff; }
+  .hero-note { font-size: 14px; color: rgba(255,255,255,0.88); margin: 20px 0 0; text-shadow: 0 1px 14px rgba(0,0,0,0.45); }
+  .btn.light { background: #ffffff; color: #1d1d1f; }
+  .btn.light:hover { background: rgba(255,255,255,0.88); text-decoration: none; }
 </style>
 </head>
 <body>
@@ -65,15 +79,25 @@
   </div>
 </header>
 
-<section style="text-align: center; padding: 76px 22px 0;">
-  <h1 class="hero">日本のテレビ、そのまま。</h1>
-  <p style="font-size: clamp(19px, 2.2vw, 26px); font-weight: 500; margin: 0 auto 20px; max-width: 22em; line-height: 1.45; letter-spacing: -0.01em;">全チャンネル1ヶ月録画。放送中の番組も、頭から。</p>
-  <div style="display: flex; gap: 26px; justify-content: center; align-items: center; flex-wrap: wrap; font-size: 17px;">
-    <a class="btn" href="#setup">無料で試す</a>
-    <a href="#pricing" style="color: #0a5ca8;">$299 スタートセットを見る</a>
+<section class="hero-sec">
+  <video class="hero-video" autoplay muted loop playsinline preload="auto" poster="lp-city-poster.jpg" aria-hidden="true">
+    <source src="lp-city.mp4" type="video/mp4">
+  </video>
+  <div class="hero-overlay"></div>
+  <div class="hero-fade"></div>
+  <div class="hero-inner">
+    <h1 class="hero">日本のテレビ、そのまま。</h1>
+    <p class="hero-sub">全チャンネル1ヶ月録画。放送中の番組も、頭から。</p>
+    <div style="display: flex; gap: 26px; justify-content: center; align-items: center; flex-wrap: wrap; font-size: 17px;">
+      <a class="btn light" href="#setup">無料で試す</a>
+      <a class="hero-link" href="#pricing">$299 スタートセットを見る</a>
+    </div>
+    <p class="hero-note">専用機器は不要です。アプリとID・パスワードだけですぐに観られます。</p>
   </div>
-  <p style="font-size: 14px; color: #6e6e73; margin: 18px 0 0;">専用機器は不要です。アプリとID・パスワードだけですぐに観られます。</p>
-  <div style="max-width: 880px; margin: 44px auto 0;">
+</section>
+
+<section style="padding: 8px 22px 0;">
+<div style="max-width: 880px; margin: 0 auto;">
     <div class="epg">
       <div class="row"><span class="ch">NHK総合</span><span>ニュース・情報番組</span><span class="live">● LIVE</span></div>
       <div class="row"><span class="ch">日本テレビ</span><span>ドラマ（1ヶ月録画から再生中）</span><span>録画</span></div>
@@ -83,7 +107,6 @@
     </div>
   </div>
 </section>
-
 <section id="features" style="padding: 96px 22px 0;">
   <div class="wrap">
     <div class="grid" style="grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));">
@@ -319,5 +342,15 @@
   </div>
 </footer>
 
+
+<script>
+(function () {
+  var video = document.querySelector('.hero-video');
+  if (video && window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    video.removeAttribute('autoplay');
+    try { video.pause(); } catch (e) {}
+  }
+})();
+</script>
 </body>
 </html>
